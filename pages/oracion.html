@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Espacio de oración y solicitud de apoyo espiritual de PICM BAYONA." />
+    <title>Oración | PICM BAYONA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="brand" href="../index.html" aria-label="Inicio"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="horarios.html">Horarios</a></li>
+            <li><a href="sacramentos.html">Sacramentos</a></li>
+            <li><a href="pastorales.html">Pastorales</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="noticias.html">Avisos</a></li>
+            <li><a href="evangelio.html">Evangelio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Cambiar modo oscuro"><i class="fa-solid fa-moon"></i></button><button class="mobile-nav-toggle" type="button" aria-label="Abrir menú"><span></span><span></span><span></span></button></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Oración</p>
+          <h1>Te acompañamos en tu fe</h1>
+          <p>Comparte tu intención y nuestra comunidad estará en oración contigo.</p>
+        </div>
+      </section>
+
+      <section class="page-shell alt-bg">
+        <div class="container form-grid">
+          <div class="form-panel reveal">
+            <p class="eyebrow">Pedido de oración</p>
+            <h2>Haz tu intención</h2>
+            <form id="prayer-form">
+              <div class="form-row">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-row">
+                <label for="request">Intención</label>
+                <textarea id="request" name="request" placeholder="Escribe tu intención de oración..." required></textarea>
+              </div>
+              <div class="form-row">
+                <label for="type">Tipo de oración</label>
+                <select id="type" name="type">
+                  <option value="gracias">Gracias</option>
+                  <option value="sanacion">Sanación</option>
+                  <option value="familia">Familia</option>
+                  <option value="trabajo">Trabajo</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" type="submit">Enviar intención</button>
+            </form>
+          </div>
+
+          <div class="content-card reveal">
+            <p class="eyebrow">Nuestra oración</p>
+            <h3>“Señor, acompáñanos”</h3>
+            <p>En esta comunidad, la oración es un camino de escucha, gratitud y esperanza. Pedimos por la paz, la sanación, la familia y la misión de cada persona.</p>
+            <div class="form-note">
+              Nuestra comunidad recibe cada intención con cariño y la lleva a la oración cotidiana.
+            </div>
+            <ul class="list-check">
+              <li>Oración por la sanación.</li>
+              <li>Acompañamiento familiar.</li>
+              <li>Esperanza para cada necesidad.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><a class="brand footer-brand" href="../index.html"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a><p class="footer-copy">Un espacio de fe, comunidad y servicio para caminar juntos en la esperanza.</p></div>
+        <div><h3>Iglesia</h3><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="nosotros.html">Historia</a></li><li><a href="nosotros.html">Misión</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div><h3>Comunidad</h3><ul><li><a href="pastorales.html">Pastorales</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Avisos</a></li></ul></div>
+        <div><h3>Fe</h3><ul><li><a href="evangelio.html">Evangelio</a></li><li><a href="sacramentos.html">Sacramentos</a></li><li><a href="oracion.html">Oración</a></li></ul></div>
+        <div><h3>Contacto</h3><ul><li>FXCW+R6P, Telesforo Jaime, Santo Domingo</li><li>+1 (809) 000-0000</li><li>contacto@picmbayona.org</li></ul></div>
+      </div>
+      <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© <span id="current-year"></span> PICM BAYONA. Todos los derechos reservados.</p><a href="#">Política de privacidad</a></div></div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Noticias y novedades de la comunidad de PICM BAYONA." />
+    <title>Avisos | PICM BAYONA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="brand" href="../index.html" aria-label="Inicio"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="horarios.html">Horarios</a></li>
+            <li><a href="sacramentos.html">Sacramentos</a></li>
+            <li><a href="pastorales.html">Pastorales</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="noticias.html" class="active">Avisos</a></li>
+            <li><a href="evangelio.html">Evangelio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Cambiar modo oscuro"><i class="fa-solid fa-moon"></i></button><button class="mobile-nav-toggle" type="button" aria-label="Abrir menú"><span></span><span></span><span></span></button></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Avisos</p>
+          <h1>El periódico de nuestra comunidad</h1>
+          <p>Información, convocatorias y noticias para caminar juntos en la fe.</p>
+        </div>
+      </section>
+
+      <section class="page-shell alt-bg">
+        <div class="container">
+          <div class="newspaper-intro">
+            <div>
+              <p class="eyebrow">Edición comunitaria</p>
+              <h2>Lo que está pasando en PICM BAYONA</h2>
+            </div>
+          </div>
+          <div id="notice-admin-panel" class="notice-admin-panel form-panel" hidden>
+            <div class="admin-dashboard-header">
+              <div><p class="eyebrow">Área administrativa</p><h2>Publicar un aviso</h2><p>Este formulario solo está disponible para usuarios administradores.</p></div>
+              <a class="text-link" href="admin.html"><i class="fa-solid fa-users-gear"></i> Usuarios</a>
+            </div>
+            <form id="notice-form">
+              <div class="form-row"><label for="notice-title">Título del aviso</label><input id="notice-title" name="title" type="text" placeholder="Ej. Reunión de pastoral juvenil" required /></div>
+              <div class="admin-form-grid">
+                <div class="form-row"><label for="notice-category">Categoría</label><input id="notice-category" name="category" type="text" placeholder="Comunidad" required /></div>
+                <div class="form-row"><label for="notice-summary">Resumen</label><input id="notice-summary" name="summary" type="text" placeholder="Una frase para la portada" required /></div>
+              </div>
+              <div class="form-row"><label for="notice-content">Contenido del aviso</label><textarea id="notice-content" name="content" placeholder="Escribe aquí todos los detalles del aviso..." required></textarea></div>
+              <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Publicar aviso</button>
+            </form>
+            <div class="admin-list-panel content-card">
+              <p class="eyebrow">Contenido publicado</p>
+              <h3>Mis avisos</h3>
+              <ul id="admin-notice-list" class="admin-notice-list"></ul>
+            </div>
+          </div>
+          <div id="notice-list" class="card-grid news-grid newspaper-grid">
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="Catequesis" />
+              <div class="news-body">
+                <span class="news-tag">Catequesis</span>
+                <p class="news-date">12 abril 2026</p>
+                <h3>Inicio de la catequesis</h3>
+                <p>Comenzamos un nuevo camino de formación para familias y jóvenes de la comunidad.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=900&q=80" alt="Retiro de adolescentes" />
+              <div class="news-body">
+                <span class="news-tag">Adolescentes</span>
+                <p class="news-date">20 abril 2026</p>
+                <h3>Retiro de adolescentes</h3>
+                <p>Un nuevo encuentro de oración, reflexión y comunidad para fortalecer la fe.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" alt="Fiesta patronal" />
+              <div class="news-body">
+                <span class="news-tag">Comunidad</span>
+                <p class="news-date">28 abril 2026</p>
+                <h3>Celebración de nuestra fiesta patronal</h3>
+                <p>Una jornada de alegría, música y comunidad para celebrar la fe y la misión.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80" alt="Voluntariado" />
+              <div class="news-body">
+                <span class="news-tag">Servicio</span>
+                <p class="news-date">05 mayo 2026</p>
+                <h3>Voluntariado comunitario</h3>
+                <p>Más personas se suman para servir a la comunidad con amor y alegría.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=80" alt="Misas" />
+              <div class="news-body">
+                <span class="news-tag">Liturgia</span>
+                <p class="news-date">18 mayo 2026</p>
+                <h3>Semana de oración y reflexión</h3>
+                <p>Una propuesta para vivir una semana de Dios con silencio, contemplación y comunidad.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card reveal">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Familias" />
+              <div class="news-body">
+                <span class="news-tag">Familias</span>
+                <p class="news-date">24 mayo 2026</p>
+                <h3>Encuentro de familias</h3>
+                <p>Un tiempo para fortalecer el amor de hogar y acompañar el crecimiento espiritual.</p>
+                <a href="#" class="text-link">Leer más</a>
+              </div>
+            </article>
+          </div>
+          <div id="empty-notices" class="content-card empty-notices" hidden>
+            <i class="fa-regular fa-newspaper"></i>
+            <h3>Aún no hay avisos publicados</h3>
+            <p>El próximo aviso de la comunidad aparecerá aquí.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><a class="brand footer-brand" href="../index.html"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a><p class="footer-copy">Un espacio de fe, comunidad y servicio para caminar juntos en la esperanza.</p></div>
+        <div><h3>Iglesia</h3><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="nosotros.html">Historia</a></li><li><a href="nosotros.html">Misión</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div><h3>Comunidad</h3><ul><li><a href="pastorales.html">Pastorales</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Avisos</a></li></ul></div>
+        <div><h3>Fe</h3><ul><li><a href="evangelio.html">Evangelio</a></li><li><a href="sacramentos.html">Sacramentos</a></li><li><a href="oracion.html">Oración</a></li></ul></div>
+        <div><h3>Contacto</h3><ul><li>FXCW+R6P, Telesforo Jaime, Santo Domingo</li><li>+1 (809) 000-0000</li><li>contacto@picmbayona.org</li></ul></div>
+      </div>
+      <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© <span id="current-year"></span> PICM BAYONA. Todos los derechos reservados.</p><a href="#">Política de privacidad</a></div></div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Consulta los horarios de misa y actividades de PICM BAYONA." />
+    <title>Horarios | PICM BAYONA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="brand" href="../index.html" aria-label="Inicio"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="horarios.html" class="active">Horarios</a></li>
+            <li><a href="sacramentos.html">Sacramentos</a></li>
+            <li><a href="pastorales.html">Pastorales</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="noticias.html">Avisos</a></li>
+            <li><a href="evangelio.html">Evangelio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Cambiar modo oscuro"><i class="fa-solid fa-moon"></i></button>
+          <button class="mobile-nav-toggle" type="button" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Horarios</p>
+          <h1>Celebraciones y tiempos de oración</h1>
+          <p>Te acompañamos con misas, catequesis y encuentros para vivir la fe con comunidad.</p>
+        </div>
+      </section>
+
+      <section class="page-shell">
+        <div class="container">
+          <div class="schedule-heading">
+            <div>
+              <p class="eyebrow">Agenda mensual</p>
+              <h2 id="schedule-month-label">Actividades del mes</h2>
+            </div>
+            <p>Consulta todas las celebraciones y actividades programadas.</p>
+          </div>
+          <div class="content-card reveal monthly-schedule-card">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Hora</th>
+                  <th>Celebración</th>
+                  <th>Ubicación</th>
+                  <th data-admin-only hidden>Gestionar</th>
+                </tr>
+              </thead>
+              <tbody id="monthly-schedule-list"></tbody>
+            </table>
+            <div id="empty-schedule" class="empty-notices" hidden>
+              <i class="fa-regular fa-calendar-xmark"></i>
+              <h3>No hay actividades programadas</h3>
+              <p>El administrador puede agregar la próxima actividad.</p>
+            </div>
+          </div>
+
+          <div id="schedule-admin-panel" class="schedule-admin-panel form-panel" hidden>
+            <div class="admin-dashboard-header">
+              <div><p class="eyebrow">Área administrativa</p><h2 id="schedule-form-title">Agregar actividad</h2><p>Solo los administradores pueden modificar la agenda mensual.</p></div>
+            </div>
+            <form id="schedule-form">
+              <input id="schedule-edit-id" name="editId" type="hidden" />
+              <div class="admin-form-grid">
+                <div class="form-row"><label for="schedule-date">Fecha</label><input id="schedule-date" name="date" type="date" required /></div>
+                <div class="form-row"><label for="schedule-time">Hora</label><input id="schedule-time" name="time" type="time" required /></div>
+              </div>
+              <div class="admin-form-grid">
+                <div class="form-row"><label for="schedule-activity">Actividad</label><input id="schedule-activity" name="activity" type="text" placeholder="Santa Misa" required /></div>
+                <div class="form-row"><label for="schedule-location">Ubicación</label><input id="schedule-location" name="location" type="text" placeholder="Iglesia parroquial" required /></div>
+              </div>
+              <div class="schedule-form-actions"><button class="btn btn-primary" type="submit"><i class="fa-solid fa-calendar-plus"></i> <span id="schedule-submit-label">Agregar actividad</span></button><button id="schedule-cancel-edit" class="btn btn-secondary schedule-cancel" type="button" hidden>Cancelar edición</button></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html"><span class="brand-mark">✝</span><span class="brand-text"><strong>PICM BAYONA</strong><small>Comunidad de fe</small></span></a>
+          <p class="footer-copy">Un espacio de fe, comunidad y servicio para caminar juntos en la esperanza.</p>
+        </div>
+        <div><h3>Iglesia</h3><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="nosotros.html">Historia</a></li><li><a href="nosotros.html">Misión</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div><h3>Comunidad</h3><ul><li><a href="pastorales.html">Pastorales</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Avisos</a></li></ul></div>
+        <div><h3>Fe</h3><ul><li><a href="evangelio.html">Evangelio</a></li><li><a href="sacramentos.html">Sacramentos</a></li><li><a href="oracion.html">Oración</a></li></ul></div>
+        <div><h3>Contacto</h3><ul><li>FXCW+R6P, Telesforo Jaime, Santo Domingo</li><li>+1 (809) 000-0000</li><li>contacto@picmbayona.org</li></ul></div>
+      </div>
+      <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© <span id="current-year"></span> PICM BAYONA. Todos los derechos reservados.</p><a href="#">Política de privacidad</a></div></div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
